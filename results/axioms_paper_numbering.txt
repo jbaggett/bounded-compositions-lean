@@ -1,0 +1,39 @@
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_2_hamiltonConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.lemma_3_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.corollary_3_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_2_and_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.corollary_7_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.corollary_7_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_7_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.BoundedCompositionLayer.corollary_7_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

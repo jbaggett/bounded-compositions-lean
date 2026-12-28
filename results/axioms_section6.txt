@@ -1,0 +1,8 @@
+'BrualdiInterchange.TraversalT2.SectionSix.lemma_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrualdiInterchange.TraversalT2.SectionSix.lemma_6_2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrualdiInterchange.TraversalT2.SectionSix.lemma_6_2_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrualdiInterchange.TraversalT2.SectionSix.blocked_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrualdiInterchange.TraversalT2.SectionSix.exceptional_agreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BrualdiInterchange.TraversalT2.SectionSix.corridor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
