@@ -1,13 +1,11 @@
--- Pinned axiom generator for the paper-numbered results of Paper-compositions, 2026-12-27 (b).
--- THIRTEEN declarations: the six main theorems, Lemma 3.2 and Corollary 3.3 of PaperNumbering.lean,
--- and the five Section 7 results of ShortSectionSeven.lean (Draft v6, after the short three-bin
--- proof replaced Sections 3 and 6).
+-- Axiom gate for the paper-numbered results of Paper-compositions.
+-- THIRTEEN declarations: in PaperNumbering.lean, Theorems 1.1 to 1.5 (two declarations for
+-- Theorem 1.2), Lemma 3.2 and Corollary 3.3; in ShortSectionSeven.lean, theorem_1_2_and_1_3,
+-- Corollaries 7.1, 7.2 and 7.7 and Theorem 7.3.
 -- The gate: every declaration carries exactly the three foundational axioms
 -- (propext, Classical.choice, Quot.sound).
--- Replaces the generator of 2026-12-27 (the first), whose theorem_1_3 carried the certificate of
--- Lemma 6.7.
--- No `open`; fully qualified names. Run from lean/:
---   lake env lean ../results/2026-12-27b_compositions_paper_numbering_axiom_generator.lean
+-- No `open`; fully qualified names. Run from the repository root:
+--   lake env lean compute/gate_paper_numbering.lean
 -- Strip the file:line:col prefix before comparing: sed -E 's/^[^ ]*\.lean:[0-9]+:[0-9]+: //'
 import BrualdiLean.RealizationGraph.TraversalT2.PaperNumbering
 #print axioms BrualdiInterchange.TraversalT2.BoundedCompositionLayer.theorem_1_1

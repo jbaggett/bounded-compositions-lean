@@ -3,7 +3,7 @@ title: "An explicit cycle tower for bounded-composition graphs"
 subtitle: "A companion note to *Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition graphs*"
 author:
   - "Jeffrey S. Baggett"
-date: "Draft, December 27, 2026; not for circulation"
+date: "December 2026"
 header-includes:
   - \usepackage{tikz}
   - \usetikzlibrary{arrows.meta}
@@ -221,7 +221,7 @@ prescribed edges, join the two paths into a Hamilton cycle. $\blacksquare$
 
 \begin{figure}[htbp]
 \centering
-\input{topics/flipgraphs/compositions/paper/figures/fig_tower_moves.tex}
+\input{figures/fig_tower_moves.tex}
 \caption{The three steps of the proof of Lemma T1.2, drawn in $\Gamma((3,3,3),4)$ against the
 faint induced graph. (a) Two consecutive rows carry a block cycle. (b) Three rows carry a cycle
 that keeps every end rung; each inner vertex of the middle row is inserted as an ear at a
@@ -264,7 +264,7 @@ Section T1. Figure \ref{fig:splice} shows it on three consecutive slabs.
 
 \begin{figure}[htbp]
 \centering
-\input{topics/flipgraphs/compositions/paper/figures/fig_splice.tex}
+\input{figures/fig_splice.tex}
 \caption{The splice on three consecutive slabs $h$, $h+1$, $h+2$ of one level of the enlarged
 box, which carry copies of the old cycles $Z_{\rho+1}$, $Z_\rho$, $Z_{\rho-1}$, where
 $\rho=r-h-1$. (a) Each slab's cycle with the ports that face a neighboring slab; the ends of
@@ -361,7 +361,7 @@ cycle at level $s$ is a Hamilton cycle of $\Gamma(a,s)$. $\blacksquare$
 
 # Printed and formal statements for this note
 
-Every step of this note has a formal counterpart in `lean/BrualdiLean/RealizationGraph/CycleTheorem/`
+Every step of this note has a formal counterpart in `BrualdiLean/RealizationGraph/CycleTheorem/`
 (and `theorem_1_1_tower` in `TraversalT2/ShortCycleTheorem.lean`), and each uses Lean's three
 standard axioms only. The formal development numbers its own steps
 differently: its "T1" is Lemma T1.1 and its "T2" is Lemma T1.2.

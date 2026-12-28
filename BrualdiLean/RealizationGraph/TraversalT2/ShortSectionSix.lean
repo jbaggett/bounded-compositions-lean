@@ -2,10 +2,10 @@ import Mathlib.Combinatorics.SimpleGraph.Basic
 import BrualdiLean.RealizationGraph.TraversalT2.PaperNumbering
 
 /-!
-# Section 6 of Paper-compositions at the printed strength
+# Lemma 2.9 and Section 6 of Paper-compositions at the printed strength
 
 The formal proof of Theorem 1.3 (`ThreeBins.suff`, written by the contingency_tables lane) uses
-Lemmas 6.1 and 6.2 only in the special cases it needs (`ThreeBins.strip2`, `ThreeBins.covL`,
+Lemmas 2.9 and 6.1 only in the special cases it needs (`ThreeBins.strip2`, `ThreeBins.covL`,
 `ThreeBins.covU`). This file states and proves the two lemmas as printed. It also proves that the
 two formal definitions of blocked pairs agree: the eighteen profile entries (`BadStar`,
 `SmallFactorStar`) used by the paper-numbered statements, and the coordinate definition
@@ -23,7 +23,7 @@ namespace BrualdiInterchange.TraversalT2.SectionSix
 
 open NaturalCut ThreeBins
 
-/-- A **strip** (Section 6.1): a sequence of distinct vertices in which any two terms whose
+/-- A **strip** (Section 2.4): a sequence of distinct vertices in which any two terms whose
 indices differ by one or two are adjacent. -/
 def IsStrip {V : Type*} (G : SimpleGraph V) (z : List V) : Prop :=
   z.Nodup ∧ ∀ (i j : ℕ) (x y : V), z[i]? = some x → z[j]? = some y → (j = i + 1 ∨ j = i + 2) →
@@ -76,11 +76,11 @@ private theorem strip_indices {m c d : ℕ} (hd : d ≤ m) (hcd : c < d)
       subst k
       exact join (left c) (right (c + 1) hd) (by unfold step; omega)
 
-/-- **Lemma 6.1 (strips).** Let `z` be a strip with `M` terms, and let `c < d` be indices. If
+/-- **Lemma 2.9 (strips).** Let `z` be a strip with `M` terms, and let `c < d` be indices. If
 `d ≥ c + 2`, or `c` is the first index, or `d` is the last, then there is a path from the term at
 `c` to the term at `d` through all the terms of the strip. (Indices from `0`: the printed `c = 1`
 and `d = M` are `c = 0` and `d + 1 = z.length`.) -/
-theorem lemma_6_1 {V : Type*} {G : SimpleGraph V} {z : List V} (hz : IsStrip G z) {c d : ℕ}
+theorem lemma_2_9 {V : Type*} {G : SimpleGraph V} {z : List V} (hz : IsStrip G z) {c d : ℕ}
     {zc zd : V} (hc : z[c]? = some zc) (hd : z[d]? = some zd) (hcd : c < d)
     (h : c + 2 ≤ d ∨ c = 0 ∨ d + 1 = z.length) :
     Trav G.Adj {x | x ∈ z} zc zd := by
@@ -133,11 +133,11 @@ private theorem row_of_bounds (h : Dist a b e) {t : ℕ} {u p : Fin 3 → ℕ}
   subst l r
   exact ThreeBins.row h ((mem_Q h).mpr (by omega)) ((mem_Q h).mpr (by omega)) first last
 
-/-- **Lemma 6.2 (the rows on one side), for `G_{≤t}`.** Let `Γ(c, s)` be given by an actively
+/-- **Lemma 6.1 (the rows on one side), for `G_{≤t}`.** Let `Γ(c, s)` be given by an actively
 normalized presentation (`Norm c s`), fix the view `(a, b, e)`, and let `u` and `p` be vertices of
 the row `R_t`. If `t > 0` and `p ≠ u`, then `G_{≤t}` has a Hamilton path from `u` to `p`. If
 `t = 0`, it has one when `u` and `p` are the two ends of `R_0`, or when `R_0 = {u}` and `p = u`. -/
-theorem lemma_6_2_lower (h : Dist a b e) (N : Norm c s) {t : ℕ} {u p : Fin 3 → ℕ}
+theorem lemma_6_1_lower (h : Dist a b e) (N : Norm c s) {t : ℕ} {u p : Fin 3 → ℕ}
     (hu : u ∈ Ly c s) (hp : p ∈ Ly c s) (hut : u a = t) (hpt : p a = t) :
     (0 < t → p ≠ u → Trav St (Q a b 0 t 0 (c b) 0 (c e) s) u p) ∧
     (t = 0 →
@@ -162,10 +162,10 @@ theorem lemma_6_2_lower (h : Dist a b e) (N : Norm c s) {t : ℕ} {u p : Fin 3 �
       rw [hall x hx hxt, hpu]
       exact ⟨le_rfl, le_rfl⟩
 
-/-- **Lemma 6.2 (the rows on one side), for `G_{≥t}`**: the last sentence of the lemma, with
+/-- **Lemma 6.1 (the rows on one side), for `G_{≥t}`**: the last sentence of the lemma, with
 `t < a_i` and `t = a_i` in place of `t > 0` and `t = 0`. `G_{≥t}` is
 `Q a b t (c a) 0 (c b) 0 (c e) s`. -/
-theorem lemma_6_2_upper (h : Dist a b e) (N : Norm c s) {t : ℕ} {u p : Fin 3 → ℕ}
+theorem lemma_6_1_upper (h : Dist a b e) (N : Norm c s) {t : ℕ} {u p : Fin 3 → ℕ}
     (hu : u ∈ Ly c s) (hp : p ∈ Ly c s) (hut : u a = t) (hpt : p a = t) :
     (t < c a → p ≠ u → Trav St (Q a b t (c a) 0 (c b) 0 (c e) s) u p) ∧
     (t = c a →

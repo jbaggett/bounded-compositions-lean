@@ -1,0 +1,2 @@
+graphs with at most 13 vertices: 318; pairs: 7009; mismatches: 0
+RESULT: PASS

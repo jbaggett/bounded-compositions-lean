@@ -2,3 +2,5 @@
 *.olean
 *.ilean
 *.trace
+compute/section8/data/
+__pycache__/
