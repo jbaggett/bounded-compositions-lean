@@ -4,7 +4,7 @@ This repository accompanies the paper of the same title by Jeffrey Baggett. It c
 formalization of the paper's theorems and of most of its other results, the axiom checks, and a note with a second, explicit proof of
 Theorem 1.1.
 
-**Status: prepared for the first arXiv version of the paper (Draft v7, 2026-12-28).** The version
+**Status: prepared for the first arXiv version of the paper (Draft v7, 2026-12-30).** The version
 the paper cites will be tagged when the paper is posted.
 
 The graph `Γ(a, s)` has as vertices the ways of placing `s` balls in `d` bins of capacities
