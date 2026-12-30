@@ -9,7 +9,7 @@ unless stated otherwise.
 |---|---|---|---|
 | "An exhaustive search over all 188 actively normalized three-bin presentations with at most sixteen vertices ... confirms that the pairs with no Hamilton path are exactly the blocked pairs." | `hamilton_ends.py` | `hamilton_ends_output.txt` | 188 presentations; 12,549 unordered pairs; 11,838 are the ends of a Hamilton path, 687 are corridor pairs and 24 exceptional pairs (on 13 presentations); no mismatch |
 | "A program that builds the paths of Sections 3 and 6 as the text describes, without any search, joins every pair that is not blocked in all 4,149 actively normalized three-bin presentations with capacities at most twelve ... and stops at a blocked pair exactly when the pair is blocked." | `check_v6_sections_3_6.py` | `CHECK_V6_REPORT.md` | 4,149 presentations (1,010 with largest capacity at most 8, 3,139 with largest capacity 9 to 12), 7,464,639 pairs; every unblocked pair joined, every blocked pair stopped at the right place |
-| "An exhaustive computation over the 318 graphs of order at most thirteen with a proper sum and with three bins and capacities at most five, four bins and capacities at most three, or five bins and capacities at most two, counted up to the order of the bins, found every length between the shortest and the longest path at each of their 7,009 pairs of vertices." | `path_lengths.py` | `path_lengths_output.txt` | 318 graphs (231, 67 and 20 with three, four and five bins); 7,009 pairs; no missing length |
+| "An exhaustive computation over the 318 presentations of order at most thirteen with a proper sum and with three bins and capacities at most five, four bins and capacities at most three, or five bins and capacities at most two, counted up to the order of the bins, found every length between the shortest and the longest path at each of their 7,009 pairs of vertices." | `path_lengths.py` | `path_lengths_output.txt` | 318 graphs (231, 67 and 20 with three, four and five bins); 7,009 pairs; no missing length |
 
 ## Running them
 
@@ -27,7 +27,7 @@ last vertices of paths that visit exactly the vertices in `mask`. This finds eve
 attainable length. The first program tests blocked pairs by Definitions 2.4 to 2.6 as printed:
 corridor pairs by the rows of the three views, exceptional pairs by permutations of the
 coordinates and the complement map onto Table 1. `crosscheck_dfs.py` recomputes the length sets of
-`path_lengths.py` by a plain depth-first enumeration of all simple paths, on all 318 graphs, and
+`path_lengths.py` by a plain depth-first enumeration of all simple paths, on all 318 presentations, and
 compares them pair by pair (`crosscheck_dfs_output.txt`: 7,009 pairs, no mismatch).
 
 `check_v6_sections_3_6.py` writes its results under `data/` beside itself; that folder is not in

@@ -7,6 +7,7 @@ revising the text. This file lists the models. The author takes full responsibil
 | tool | model | first use | last use | days |
 |---|---|---|---|---|
 | ChatGPT | GPT Sol | 2026-12-12 | 2026-12-21 |  |
+| ChatGPT | GPT Astra | 2026-12-28 | 2026-12-30 |  |
 | Claude Code | Claude Fable 5 | 2026-07-17 | 2026-07-20 | 3 |
 | Claude Code | Claude Opus 4.8 | 2026-07-20 | 2026-07-24 | 5 |
 | Claude Code | Claude Opus 5 | 2026-07-24 | 2026-12-10 | 17 |
