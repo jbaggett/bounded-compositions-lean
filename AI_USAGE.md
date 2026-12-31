@@ -11,10 +11,10 @@ revising the text. This file lists the models. The author takes full responsibil
 | Claude Code | Claude Fable 5 | 2026-07-17 | 2026-07-20 | 3 |
 | Claude Code | Claude Opus 4.8 | 2026-07-20 | 2026-07-24 | 5 |
 | Claude Code | Claude Opus 5 | 2026-07-24 | 2026-12-10 | 17 |
-| Claude Code | Claude Opus 5.5 | 2026-09-24 | 2026-12-30 | 16 |
+| Claude Code | Claude Opus 5.5 | 2026-09-24 | 2026-12-31 | 17 |
 | Claude Code | Claude Fable 5.2 | 2026-12-12 | 2026-12-15 | 4 |
 | Claude Code | Claude Haiku 5.5 | 2026-12-12 | 2026-12-15 | 3 |
-| Claude Code | Claude Opus 5.6 | 2026-12-24 | 2026-12-30 | 6 |
+| Claude Code | Claude Opus 5.6 | 2026-12-24 | 2026-12-31 | 7 |
 | Codex | GPT-5.6 Sol | 2026-07-17 | 2026-12-21 | 24 |
 | Codex | GPT-6 Astra | 2026-10-01 | 2026-12-25 | 5 |
 | Codex | GPT-6.3 Astra | 2026-12-27 | 2026-12-27 | 1 |

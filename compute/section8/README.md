@@ -5,11 +5,11 @@ uses them. Each program takes its definitions from the printed text and needs on
 later (`check_v6_sections_3_6.py` also needs `g++` with C++17). Each order of the bins is a separate presentation
 unless stated otherwise.
 
-| Section 8 says | program | output | result |
+| Section 8 says that programs | program | output | result |
 |---|---|---|---|
-| "An exhaustive search over all 188 actively normalized three-bin presentations with at most sixteen vertices ... confirms that the pairs with no Hamilton path are exactly the blocked pairs." | `hamilton_ends.py` | `hamilton_ends_output.txt` | 188 presentations; 12,549 unordered pairs; 11,838 are the ends of a Hamilton path, 687 are corridor pairs and 24 exceptional pairs (on 13 presentations); no mismatch |
-| "A program that builds the paths of Sections 3 and 6 as the text describes, without any search, joins every pair that is not blocked in all 4,149 actively normalized three-bin presentations with capacities at most twelve ... and stops at a blocked pair exactly when the pair is blocked." | `check_v6_sections_3_6.py` | `CHECK_V6_REPORT.md` | 4,149 presentations (1,010 with largest capacity at most 8, 3,139 with largest capacity 9 to 12), 7,464,639 pairs; every unblocked pair joined, every blocked pair stopped at the right place |
-| "An exhaustive computation over the 318 presentations of order at most thirteen with a proper sum and with three bins and capacities at most five, four bins and capacities at most three, or five bins and capacities at most two, counted up to the order of the bins, found every length between the shortest and the longest path at each of their 7,009 pairs of vertices." | `path_lengths.py` | `path_lengths_output.txt` | 318 graphs (231, 67 and 20 with three, four and five bins); 7,009 pairs; no missing length |
+| "confirmed Theorem 1.3 by exhaustive search on every proper three-bin graph with at most sixteen vertices" | `hamilton_ends.py` | `hamilton_ends_output.txt` | 188 presentations; 12,549 unordered pairs; 11,838 are the ends of a Hamilton path, 687 are corridor pairs and 24 exceptional pairs (on 13 presentations); no mismatch |
+| "carried out the constructions of Sections 3 and 6 on all actively normalized three-bin graphs with capacities at most twelve" | `check_v6_sections_3_6.py` | `CHECK_V6_REPORT.md` | 4,149 presentations (1,010 with largest capacity at most 8, 3,139 with largest capacity 9 to 12), 7,464,639 pairs; every unblocked pair joined, every blocked pair stopped at the right place |
+| "confirmed Theorem 1.5 by exhaustive search on small graphs with three, four and five bins": the 318 presentations of order at most thirteen with a proper sum and with three bins and capacities at most five, four bins and capacities at most three, or five bins and capacities at most two, counted up to the order of the bins | `path_lengths.py` | `path_lengths_output.txt` | 318 graphs (231, 67 and 20 with three, four and five bins); 7,009 pairs; no missing length |
 
 ## Running them
 

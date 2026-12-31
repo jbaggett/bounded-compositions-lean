@@ -1,8 +1,8 @@
 # Formal verification and computations
 
 *Companion to* "Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition
-graphs" *(Jeffrey S. Baggett). Section, lemma, table and equation numbers refer to Draft v7 of the
-paper (2026-12-30), in which Sections 3 and 6 carry the short proof of Theorem 1.3 and no proof
+graphs" *(Jeffrey S. Baggett). Section, lemma, table and equation numbers refer to the first arXiv version of
+the paper (2026-12-31), in which Sections 3 and 6 carry the short proof of Theorem 1.3 and no proof
 uses a computation. Many Lean declaration names are older than this numbering; the end of Part 2
 lists which declaration proves which numbered result.*
 

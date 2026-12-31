@@ -5,7 +5,7 @@ formalization of the paper's theorems and of most of its other results, the axio
 Theorem 1.1.
 
 **Status: the version tagged `arxiv-v1` is the one cited by the first arXiv version of the paper
-(Draft v7, 2026-12-30).**
+(the text of 2026-12-31).**
 
 The graph `Γ(a, s)` has as vertices the ways of placing `s` balls in `d` bins of capacities
 `a_1, ..., a_d`. Two placements are adjacent when they differ by moving one ball from one bin to
